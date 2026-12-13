@@ -1,7 +1,7 @@
 # Video Trimmer
 
 Cut a video in the browser. Pick the start and the end, optionally drop the sound, save a smaller
-file. **The clip never leaves the device** — there is no server, no account, no upload.
+file. **The clip never leaves the device** - there is no server, no account, no upload.
 
 Live: <https://tekideki.github.io/Video-Trim/>
 
@@ -17,14 +17,14 @@ still works.
 - keeps the part between the start and end point, and nothing else;
 - optionally removes the audio track;
 - three size/quality levels (about 8, 3.5 and 1.2 Mbit/s of video);
-- writes WebM (VP9/VP8 + Opus), or MP4 (H.264 + AAC) where the browser can record it — Safari;
+- writes WebM (VP9/VP8 + Opus), or MP4 (H.264 + AAC) where the browser can record it - Safari;
 - **Save this frame**: a PNG of the current picture, with no re-encoding at all;
 - offline after the first load (service worker), light and dark theme, keyboard accessible.
 
 ## What it does not do
 
 Joining clips, titles, transitions, changing the resolution. It is a trimmer, not an editor. For
-editing, see `Cutline` (the open-source editor this page took its approach from — vanilla JS,
+editing, see `Cutline` (the open-source editor this page took its approach from - vanilla JS,
 WebCodecs/WebGL, no build step).
 
 ## The one honest cost
@@ -63,8 +63,8 @@ pastreaza in `localStorage` (`video-trim-lang`). Se schimba o data cu limba: `<h
 
 ## Poze
 
-- `docs/preview-desktop.png` — pagina cu un clip încărcat, selecție 0:00.8 - 0:03.2
-- `docs/preview-mobile.png` — același lucru la 390px
-- `docs/hub-card.png` — cardul din hub-ul freehtml.dev
+- `docs/preview-desktop.png` - pagina cu un clip încărcat, selecție 0:00.8 - 0:03.2
+- `docs/preview-mobile.png` - același lucru la 390px
+- `docs/hub-card.png` - cardul din hub-ul freehtml.dev
 
 Uneltele din listă: [freehtml.dev](https://freehtml.dev/) · scurtătură: `freehtml.dev/trim/`.
